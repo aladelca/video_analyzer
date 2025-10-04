@@ -1,0 +1,31 @@
+# YouTube video extraction dependencies
+
+# Core dependencies
+yt-dlp>=2024.0.0
+youtube-transcript-api>=0.6.0
+
+# Whisper transcription
+faster-whisper>=1.0.0
+
+# Display and formatting
+rich>=13.0.0
+
+# Django and API dependencies
+django>=5.2.0
+djangorestframework>=3.16.0
+
+# AI and ML dependencies
+sentence-transformers>=5.1.0
+torch>=2.8.0
+faiss-cpu>=1.12.0
+openai>=2.1.0
+numpy>=1.24.0
+scikit-learn>=1.7.0
+
+# Environment and utilities
+python-dotenv>=1.1.0
+
+# Note: ffmpeg is required but must be installed separately:
+# - macOS: brew install ffmpeg
+# - Ubuntu/Debian: sudo apt-get install ffmpeg
+# - Windows: Download from https://ffmpeg.org/download.html
